@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "pablooptimizer",
+  "version": "1.0.0",
+  "name": "Pablo Optimizer",
+  "description": "Pearl catch macro: press R to throw an ender pearl, then a wind charge.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.pablooptimizer.PabloOptimizerClient"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
